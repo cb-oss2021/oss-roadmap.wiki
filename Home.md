@@ -3,13 +3,13 @@
 
 ## 참여한 사람
 
-![이현주](https://img.shields.io/badge/충북대학교_소프트웨어학과-이현주-blue)  
+![이한주](https://img.shields.io/badge/충북대학교_소프트웨어학과-이한주-blue)  
 ![홍영선](https://img.shields.io/badge/충북대학교_소프트웨어학과-홍영선-blue)  
 ![황승혜](https://img.shields.io/badge/충북대학교_소프트웨어학과-조정제-blue)  
 ![오세한](https://img.shields.io/badge/충북대학교_정보통신공학부-오세한-blue)  
 
 ## 역할
-> **이현주**
+> **이한주**
 * 백엔드 커리큘럼 컴포넌트 개발
 > **홍영선**
 * 웹페이지 레이아웃 및 기능 구현

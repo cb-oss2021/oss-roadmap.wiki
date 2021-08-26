@@ -5,7 +5,7 @@
 
 ![이한주](https://img.shields.io/badge/충북대학교_소프트웨어학과-이한주-blue)  
 ![홍영선](https://img.shields.io/badge/충북대학교_소프트웨어학과-홍영선-blue)  
-![황승혜](https://img.shields.io/badge/충북대학교_소프트웨어학과-조정제-blue)  
+![황승혜](https://img.shields.io/badge/충북대학교_소프트웨어학과-황승혜-blue)  
 ![오세한](https://img.shields.io/badge/충북대학교_정보통신공학부-오세한-blue)  
 
 ## 역할
